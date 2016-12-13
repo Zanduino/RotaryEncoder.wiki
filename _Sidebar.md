@@ -1,5 +1,7 @@
 ## Overview
 [Overview](https://github.com/SV-Zanshin/RotaryEncoder/wiki)  
-[Class Instantiation](https://github.com/SV-Zanshin/RotaryEncoder/wiki/Class-Instantiation)  
+[Class Instantiation](https://github.com/SV-Zanshin/RotaryEncoder/wiki/Class-Instantiation)   
 ## Public Functions
 [GetButton()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetButton())   
+[GetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetEncoderValue())   
+[SetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetEncoderValue())   
