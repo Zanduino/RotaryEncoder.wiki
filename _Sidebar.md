@@ -5,3 +5,4 @@
 [GetButton()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetButton())   
 [GetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetEncoderValue())   
 [SetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetEncoderValue())   
+[SetLEDState()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetLEDState())   
