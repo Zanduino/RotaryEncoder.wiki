@@ -1,4 +1,5 @@
 ## Overview
 [Overview](https://github.com/SV-Zanshin/RotaryEncoder/wiki)  
+[Class Instantiation](https://github.com/SV-Zanshin/RotaryEncoder/wiki/Class-Instantiation)  
 ## Public Functions
-[StdDevTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/StdDevTemperature())   
+[GetButton()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetButton())   
