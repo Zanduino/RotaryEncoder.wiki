@@ -1,8 +1,8 @@
-## EncoderClass(LeftPin, RightPin, PushPin, RedPin, GreenPin, BluePin);
+## EncoderClass(LeftPin,RightPin,PushPin,RedPin,GreenPin,BluePin);
 
 The class instantiation requires 6 parameters to be set. The first three parameters must reflect actual pins, if the 3 LED lights are not used the parameter values can be set to 0.
 
-The RotaryEncoder class uses hardware interrupts to detect rotation on the encoder as well as pushbutton presses. Each Atmel processor has a specific set of pins which can be used for hardware interrupts so the selection is quite limited. The three pins used must be in the list below for the appropriate processor:
+The RotaryEncoder class uses hardware interrupts to detect rotation on the encoder as well as push button presses. Each Atmel processor has a specific set of pins which can be used for hardware interrupts so the selection is quite limited. The three pins used must be in the list below for the appropriate processor:
 <table>
 <tr>
 <th>Board</th>
@@ -56,8 +56,7 @@ The 3 pins used for the LED lights need to be PWM pins so that the lights can be
       Serial.begin(115200);
       delay(1000);
     } // of method setup()
- 
-    void loop(){
+     void loop(){
       static int last = Encoder.GetEncoderValue();
       if (Encoder.GetEncoderValue()!=last) { // If the reading has changed  //
         last = Encoder.GetEncoderValue();    // display the new value       //
