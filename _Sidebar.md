@@ -8,3 +8,6 @@
 [SetLEDState()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetLEDState())   
 [SetFade()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetFade())   
 [SetColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetColor())   
+[SetPushButtonColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetPushButtonColor())   
+[SetCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCWTurnColor())   
+[SetCCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCCWTurnColor())   
