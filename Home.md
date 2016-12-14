@@ -17,5 +17,5 @@ Likewise the 3 pins used for the Red, Green and Blue LED lights need to be PWM-c
 rotary encoder uses a common cathode (+) pin, so the 3 lights are driven to ground for full power and high for "OFF"; meaning an analog 
 write of "255" turns the respective LED off and an analog write of "0" turns it on at full power.
 
-Fading of the LEDs is done by piggy-backing off the timer0, which is used by the Arduino millis() function. 
+Fading of the LEDs is done by using the same timer that millis() uses, timer0, and triggering a fade pulse every millisecond.
 
