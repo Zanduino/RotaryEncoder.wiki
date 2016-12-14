@@ -40,7 +40,7 @@ The 3 pins used for the LED lights need to be PWM pins so that the lights can be
 
 ### Example:
 
-    #include <Encoder.h>                // Include Encoder library          //
+    #include <RotaryEncoder.h>          // Include Encoder library          //
     const uint8_t  ROTARY_PIN_1   =  2; // Pin for left rotary encoder pin  //
     const uint8_t  ROTARY_PIN_2   =  3; // Pin for right rotary encoder pin //
     const uint8_t  PUSHBUTTON_PIN =  7; // Pin for pushbutton connector pin //
