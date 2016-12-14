@@ -1,6 +1,6 @@
-## EncoderClass(LeftPin,RightPin,PushPin,RedPin,GreenPin,BluePin);
+## EncoderClass(LeftPin,RightPin,PushPin[,RedPin][,GreenPin][,BluePin]);
 
-The class instantiation requires 6 parameters to be set. The first three parameters must reflect actual pins, if the 3 LED lights are not used the parameter values can be set to 0.
+The class instantiation requires the first 3 parameters for the interrupts to be set, while the 3 pins for the LED lights are optional. If only a Blue LED is connected, then use "255" for the unused pins, e.g. "EncoderClass Encoder(LEFT_PIN,RIGHT_PIN,BUTTON_PIN,255,255,BLUE_PIN).
 
 The RotaryEncoder class uses hardware interrupts to detect rotation on the encoder as well as push button presses. Each Atmel processor has a specific set of pins which can be used for hardware interrupts so the selection is quite limited. The three pins used must be in the list below for the appropriate processor:
 <table>
