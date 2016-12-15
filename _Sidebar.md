@@ -11,3 +11,4 @@
 [SetPushButtonColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetPushButtonColor())   
 [SetCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCWTurnColor())   
 [SetCCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCCWTurnColor())   
+[TimerISR() (unused)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/TimerISR())   
