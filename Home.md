@@ -19,3 +19,8 @@ write of "255" turns the respective LED off and an analog write of "0" turns it 
 
 Fading of the LEDs is done by using the same timer that millis() uses, timer0, and triggering a fade pulse every millisecond.
 
+See below for an example breadboard using an Arduino Micro with pin connections as used in these wiki pages:
+
+Sample breadboard application:
+
+<img src="https://github.com/SV-Zanshin/RotaryEncoder/blob/master/Images/RotaryEncoder.png" width="100%"/>
