@@ -3,7 +3,7 @@
 methods for accessing the 3-Color LED Rotary Encoder. This is manufactured by Top-Up and other companies and is available from many 
 sources on the internet. The manufacturer's serial number is EC12PSD-017 and it can be found referenced at sources such as 
 https://www.sparkfun.com/products/10982 or https://www.proto-pic.co.uk/rotary-encoder-illuminated-rgb.html along with numerous other 
-places on eBay or Amazon. The encoder sends out rotational information on 2 pins using a quadrature system and also has a pushbutton.
+places on eBay or Amazon. The encoder sends out rotational information on 2 pins using a quadrature system and also has a pushbutton. The [Bourns PEL2T](http://www.bourns.com/docs/Product-Datasheets/PEL12T.pdf) is an identical model and this library and sample code will work for this rotary encoder as well.
 
 While I've seen a couple of libraries that will work for this encoder, I wanted to use this in a project and opted to create a specific
 library for it. It not only supports setting colors for the clockwise, counterclockwise and pushbutton along with a pleasing fade; but
