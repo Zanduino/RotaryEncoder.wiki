@@ -13,7 +13,7 @@ This function will turn the fader **off** or **on** at a certain speed. The libr
     void setup() {
       Serial.begin(115200);
       delay(1000);
-      Encoder.SetFade(false); // turn off fade mode
+      Encoder.SetFade(0);     // turn off fade mode
       delay(10000);           // wait for 10 seconds to let someone fiddle with the controls
       Encoder.SetFadeRate(3); // turn on the fader to fade in .382 seconds
     } // of method setup()
