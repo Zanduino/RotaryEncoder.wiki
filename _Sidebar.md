@@ -8,7 +8,7 @@
 [GetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/GetEncoderValue())   
 [SetEncoderValue()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetEncoderValue())   
 [SetLEDState()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetLEDState())   
-[SetFade()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetFade())   
+[SetFadeRate()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetFadeRate())   
 [SetColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetColor())   
 [SetPushButtonColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetPushButtonColor())   
 [SetCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCWTurnColor())   
