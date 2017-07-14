@@ -16,5 +16,5 @@
 [TimerISR() (unused)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/TimerISR())   
 
 ## Example Program
-[StandardColors)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/StandardColors)   
+[StandardColors.ino)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/StandardColors.ino)   
 
