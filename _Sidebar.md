@@ -14,3 +14,7 @@
 [SetCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCWTurnColor())   
 [SetCCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCCWTurnColor())   
 [TimerISR() (unused)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/TimerISR())   
+
+## Example Program
+[StandardColors)](https://github.com/SV-Zanshin/RotaryEncoder/wiki/StandardColors)   
+
