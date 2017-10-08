@@ -1,4 +1,4 @@
-## EncoderClass(LeftPin,RightPin,PushPin[,RedPin][,GreenPin][,BluePin]);
+## EncoderClass(LeftPin,RightPin,PushPin[,RedPin][,GreenPin][,BluePin],[HW-Debounce]);
 
 The class instantiation requires the first 3 parameters for the interrupts to be set, while the 3 pins for the LED lights are optional. If only a Blue LED is connected, then use "255" for the unused pins, e.g. "EncoderClass Encoder(LEFT_PIN,RIGHT_PIN,BUTTON_PIN,255,255,BLUE_PIN).
 
@@ -35,6 +35,8 @@ The RotaryEncoder class uses hardware interrupts to detect rotation on the encod
 </table>
 
 The 3 pins used for the LED lights need to be PWM pins so that the lights can be set to varying levels of brightness and for the fade algorithm to work. While there are generally more PWM pins on Atmel processors than hardware interrupt pins, the selection here is also limited. The analog pins on the Atmel processors are 8bit so have a range from 0 to 255. Since this rotary encoder has a common cathode (+) for the LED lights, the 3 pins need to be driven to ground (analog value of 0) in order for the light to be on at full power and when the value is set to the maximum of 255 the LED is turned off.
+
+The last optional parameter, HW-Debounce, defaults to "false" which means that the Arduino internal pull-ups are activated on the rotary pins 1 and 2. If set to "true" then some method of hardware debouncing is being used which means that the internal pull-ups are not to be used.
 
 ***
 
