@@ -1,6 +1,6 @@
 ## SetLEDState(NewState);
 
-This function will set the LED lights on the encoder ON or OFF (true or false parameters). When setting the LEDs to "ON" they are all turned off by default until either explicitly set using [SetColor](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetColor()) or if a rotation or click occurs and the corresponding settings for [SetCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCWTurnColor()), [SetCCWTurnColor()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetCCWTurnColor()) or [SetPushButtonColor](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetPushButtonColor()) are set to non-dark.
+This function will set the LED lights on the encoder ON or OFF (true or false parameters). When setting the LEDs to "ON" they are all turned off by default until either explicitly set using [SetColor](https://github.com/Zanduino/RotaryEncoder/wiki/SetColor()) or if a rotation or click occurs and the corresponding settings for [SetCWTurnColor()](https://github.com/Zanduino/RotaryEncoder/wiki/SetCWTurnColor()), [SetCCWTurnColor()](https://github.com/Zanduino/RotaryEncoder/wiki/SetCCWTurnColor()) or [SetPushButtonColor](https://github.com/Zanduino/RotaryEncoder/wiki/SetPushButtonColor()) are set to non-dark.
 
 ***
 

@@ -1,6 +1,6 @@
 ## SetColor(RedValue, GreenValue, BlueValue);
 
-This function will set the LED color to the given Red, Green and Blue values; where 0 equates to full power on and 255 to off with corresponding PWM values in between. This command will have no effect if [SetLEDState()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetLEDState()) is turned off.
+This function will set the LED color to the given Red, Green and Blue values; where 0 equates to full power on and 255 to off with corresponding PWM values in between. This command will have no effect if [SetLEDState()](https://github.com/Zanduino/RotaryEncoder/wiki/SetLEDState()) is turned off.
 
 ***
 

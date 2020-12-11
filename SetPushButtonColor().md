@@ -1,6 +1,6 @@
 ## SetPushButtonColor(RedValue, GreenValue, BlueValue);
 
-This function will set the color to which the encoder is set when the pushbutton is pressed. The Red, Green and Blue values are set where 0 corresponds to full power on and 255 to off with corresponding PWM values in between. If the  [SetFade()](https://github.com/SV-Zanshin/RotaryEncoder/wiki/SetFade()) is turned on then the light will fade to off after button press, otherwise it will remain at the set brightness level.
+This function will set the color to which the encoder is set when the pushbutton is pressed. The Red, Green and Blue values are set where 0 corresponds to full power on and 255 to off with corresponding PWM values in between. If the  [SetFade()](https://github.com/Zanduino/RotaryEncoder/wiki/SetFade()) is turned on then the light will fade to off after button press, otherwise it will remain at the set brightness level.
 
 The default value for the pushbutton press is (255,0,0), or full brightness red color.
 
